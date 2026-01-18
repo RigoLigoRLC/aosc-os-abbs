@@ -1,0 +1,5 @@
+VER=2.5.3
+
+SRCS="git::commit=f0154141b1f1501490bac8e0235214bf8f00f715::https://git.code.sf.net/p/cdesktopenv/code"
+CHKSUMS="SKIP"
+

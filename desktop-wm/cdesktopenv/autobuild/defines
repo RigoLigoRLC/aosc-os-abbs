@@ -1,0 +1,6 @@
+PKGNAME=cdesktopenv
+PKGSEC=x11
+PKGDEP="libjpeg-turbo libtirpc libutempter libtool ksh93 x11-lib xcb-util ncurses motif opensp linux-pam rpcbind tcl xbitmaps xorg-server ncompress rpcsvc-proto"
+PKGDES="Desktop environment based on Motif library"
+
+ABTYPE=self

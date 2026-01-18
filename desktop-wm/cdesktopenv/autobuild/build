@@ -1,0 +1,19 @@
+
+abinfo "Enter CDE source directory..."
+cd $SRCDIR/cde/
+
+abinfo "Execute ./autogen.sh..."
+./autogen.sh
+
+abinfo "Begin configuration of CDE..."
+./configure prefix=$PKGDIR
+
+abinfo "Begin building CDE..."
+make -j$(nproc)
+
+abinfo "Installing CDE to PKGDIR..."
+make install
+
+abinfo "Move /bin to /usr/bin..."
+mv $PKGDIR/bin $PKGDIR/usr/bin
+
