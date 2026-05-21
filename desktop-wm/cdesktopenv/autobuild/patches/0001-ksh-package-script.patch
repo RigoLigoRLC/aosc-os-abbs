@@ -1,0 +1,11 @@
+diff --git a/cde/programs/dtksh/ksh93/bin/package b/cde/programs/dtksh/ksh93/bin/package
+index ec6b7f0cb..fe428e63a 100755
+--- a/cde/programs/dtksh/ksh93/bin/package
++++ b/cde/programs/dtksh/ksh93/bin/package
+@@ -1,4 +1,5 @@
+-########################################################################
++#!/bin/sh
++#########################################################################
+ #                                                                      #
+ #               This software is part of the ast package               #
+ #          Copyright (c) 1994-2012 AT&T Intellectual Property          #
