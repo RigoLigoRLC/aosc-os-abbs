@@ -6,13 +6,13 @@ abinfo "Execute ./autogen.sh..."
 ./autogen.sh
 
 abinfo "Begin configuration of CDE..."
-./configure prefix=$PKGDIR
+./configure
 
 abinfo "Begin building CDE..."
 make -j$(nproc)
 
 abinfo "Installing CDE to PKGDIR..."
-make install
+make install DESTDIR=$PKGDIR
 
 abinfo "Move /bin to /usr/bin..."
 mkdir -p $PKGDIR/usr
