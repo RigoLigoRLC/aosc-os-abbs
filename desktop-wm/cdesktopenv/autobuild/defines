@@ -4,3 +4,6 @@ PKGDEP="libjpeg-turbo libtirpc libutempter libtool ksh93 x11-lib xcb-util ncurse
 PKGDES="Desktop environment based on Motif library"
 
 ABTYPE=self
+ABQA=0
+ABSPLITDBG=0
+
