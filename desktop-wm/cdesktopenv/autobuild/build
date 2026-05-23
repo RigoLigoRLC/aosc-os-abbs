@@ -14,15 +14,3 @@ make -j$(nproc)
 abinfo "Installing CDE to PKGDIR..."
 make install DESTDIR=$PKGDIR
 
-abinfo "Move /bin to /usr/bin..."
-mkdir -p $PKGDIR/usr
-mv $PKGDIR/bin $PKGDIR/usr/bin
-
-abinfo "Move /lib to /usr/lib..."
-mv $PKGDIR/lib $PKGDIR/usr/lib
-
-abinfo "Move misc..."
-mv $PKGDIR/share $PKGDIR/usr/share
-mv $PKGDIR/include $PKGDIR/usr/include
-mv $PKGDIR/libexec $PKGDIR/usr/libexec
-
